@@ -1,16 +1,19 @@
-## Hi there 👋
+## Priyanka Burkul
 
-<!--
-**priyanka-sre/priyanka-sre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I work with AWS EKS, Kubernetes, Terraform and observability.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[slo-lab](https://github.com/priyanka-sre/slo-lab)**: learning lab for SLOs and burn-rate alerting with Prometheus and Grafana.
+
+**[AI-kubernetes-SRE-agent](https://github.com/priyanka-sre/AI-kubernetes-SRE-agent)**: read-only, rule-based Kubernetes pod diagnosis from status, events and logs.
+
+**[aws-landing-zone](https://github.com/priyanka-sre/aws-landing-zone)**: Terraform baseline for a single AWS account (in progress).
+
+**[terraform-enterprise](https://github.com/priyanka-sre/terraform-enterprise)**: Terraform on Azure with an Azure DevOps pipeline.
+
+**[Kafka-Microservices-Demo](https://github.com/priyanka-sre/Kafka-Microservices-Demo)**: Spring Boot producer and consumer using Kafka and MariaDB.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/priyanka-burkul)
