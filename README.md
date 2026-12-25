@@ -8,6 +8,8 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 ![slo-lab architecture](https://raw.githubusercontent.com/priyanka-sre/slo-lab/main/docs/architecture-3d.svg)
 
+[Open the interactive 3D version](https://priyanka-sre.github.io/slo-lab/)
+
 **[AI-kubernetes-SRE-agent](https://github.com/priyanka-sre/AI-kubernetes-SRE-agent)**: read-only, rule-based Kubernetes pod diagnosis from status, events and logs.
 
 **[aws-landing-zone](https://github.com/priyanka-sre/aws-landing-zone)**: Terraform baseline for a single AWS account (in progress).
