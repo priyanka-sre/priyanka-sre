@@ -4,6 +4,8 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 ### Projects
 
+**EKS platform** ([infrastructure](https://github.com/priyanka-sre/eks-platform-infra) and [GitOps](https://github.com/priyanka-sre/eks-platform-gitops)): Terraform and Argo CD, with signed images, admission policies, burn-rate alerts, TLS and external secrets. The GitOps layer is tested on a temporary `kind` cluster in CI; nothing has run on AWS yet.
+
 **[slo-lab](https://github.com/priyanka-sre/slo-lab)**: learning lab for SLOs and burn-rate alerting with Prometheus and Grafana.
 
 ![slo-lab architecture](https://raw.githubusercontent.com/priyanka-sre/slo-lab/main/docs/architecture-3d.svg)
