@@ -6,11 +6,13 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 **EKS platform** ([infrastructure](https://github.com/priyanka-sre/eks-platform-infra) and [GitOps](https://github.com/priyanka-sre/eks-platform-gitops)): Terraform and Argo CD, with signed images, admission policies, burn-rate alerts, TLS and external secrets. The GitOps layer is tested on a temporary `kind` cluster in CI; nothing has run on AWS yet.
 
-**[slo-lab](https://github.com/priyanka-sre/slo-lab)**: learning lab for SLOs and burn-rate alerting with Prometheus and Grafana.
+**[slo-lab](https://github.com/priyanka-sre/slo-lab)**: learning lab for SLOs and burn-rate alerting with Prometheus and Grafana. Includes [chaos experiments](https://github.com/priyanka-sre/slo-lab/blob/main/docs/chaos.md) run in CI.
 
 ![slo-lab architecture](https://raw.githubusercontent.com/priyanka-sre/slo-lab/main/docs/architecture-3d.svg)
 
 [Open the interactive 3D version](https://priyanka-sre.github.io/slo-lab/)
+
+**[cloud-cost-checker](https://github.com/priyanka-sre/cloud-cost-checker)**: Python tool that flags idle, unused or oversized cloud resources. Its AWS collector is tested with simulated responses only.
 
 **[AI-kubernetes-SRE-agent](https://github.com/priyanka-sre/AI-kubernetes-SRE-agent)**: read-only, rule-based Kubernetes pod diagnosis from status, events and logs.
 
