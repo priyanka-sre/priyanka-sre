@@ -20,7 +20,7 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 **[AI-kubernetes-SRE-agent](https://github.com/priyanka-sre/AI-kubernetes-SRE-agent)**: read-only, rule-based Kubernetes pod diagnosis from status, events and logs.
 
-**[aws-landing-zone](https://github.com/priyanka-sre/aws-landing-zone)**: Terraform baseline for a single AWS account (in progress).
+**[aws-landing-zone](https://github.com/priyanka-sre/aws-landing-zone)**: multi-account AWS landing zone in Terraform, with guardrails and central audit logs. Checked in CI, not yet applied to AWS.
 
 **[terraform-enterprise](https://github.com/priyanka-sre/terraform-enterprise)**: Terraform on Azure with an Azure DevOps pipeline.
 
