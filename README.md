@@ -12,6 +12,8 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 [Open the interactive 3D version](https://priyanka-sre.github.io/slo-lab/)
 
+**[disaster-recovery-lab](https://github.com/priyanka-sre/disaster-recovery-lab)**: loses a whole PostgreSQL cluster on `kind`, restores it from backups, and measures recovery time and data loss.
+
 **[kafka-keda-lab](https://github.com/priyanka-sre/kafka-keda-lab)**: three-broker Kafka on `kind` with Strimzi, consumers scaled on lag with KEDA, and failure experiments run in CI.
 
 **[cloud-cost-checker](https://github.com/priyanka-sre/cloud-cost-checker)**: Python tool that flags idle, unused or oversized cloud resources. Its AWS collector is tested with simulated responses only.
