@@ -12,6 +12,8 @@ Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I 
 
 [Open the interactive 3D version](https://priyanka-sre.github.io/slo-lab/)
 
+**[kafka-keda-lab](https://github.com/priyanka-sre/kafka-keda-lab)**: three-broker Kafka on `kind` with Strimzi, consumers scaled on lag with KEDA, and failure experiments run in CI.
+
 **[cloud-cost-checker](https://github.com/priyanka-sre/cloud-cost-checker)**: Python tool that flags idle, unused or oversized cloud resources. Its AWS collector is tested with simulated responses only.
 
 **[AI-kubernetes-SRE-agent](https://github.com/priyanka-sre/AI-kubernetes-SRE-agent)**: read-only, rule-based Kubernetes pod diagnosis from status, events and logs.
