@@ -1,6 +1,6 @@
 ## Priyanka Burkul
 
-Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I work with AWS EKS, Kubernetes, Terraform and observability.
+Senior SRE / Platform Engineer based in Ireland, with 8+ years of experience. I work with AWS EKS, Kubernetes, Terraform and observability.
 
 **[See my portfolio](https://priyanka-sre.github.io/)** for what each test found, with charts.
 
