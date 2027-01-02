@@ -2,6 +2,8 @@
 
 Senior SRE / Platform Engineer based in Ireland, with 9+ years of experience. I work with AWS EKS, Kubernetes, Terraform and observability.
 
+**[See my portfolio](https://priyanka-sre.github.io/)** for what each test found, with charts.
+
 ### Projects
 
 **EKS platform** ([infrastructure](https://github.com/priyanka-sre/eks-platform-infra) and [GitOps](https://github.com/priyanka-sre/eks-platform-gitops)): Terraform and Argo CD, with signed images, admission policies, burn-rate alerts, TLS and external secrets. The GitOps layer is tested on a temporary `kind` cluster in CI; nothing has run on AWS yet.
